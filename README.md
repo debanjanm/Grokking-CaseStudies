@@ -19,6 +19,12 @@ Case studies are grouped by problem type, not by source platform.
 
 Each case study folder uses [TEMPLATE.md](./TEMPLATE.md) as its README.
 
+## Real vs Illustrative
+Each case study's **Source** line says which kind it is.
+
+- **Real** case studies are distilled from actual competition work in [Competitive-DataScience](https://github.com/debanjanm/Competitive-DataScience), with every number traceable to the code: [Pump it Up](./classification/pump-it-up-water-pumps/README.md), [Disaster Tweets](./nlp/disaster-tweets/README.md), [PaySim Mobile-Money Fraud](./imbalanced-data/paysim-mobile-money-fraud/README.md).
+- **Illustrative** case studies are worked examples on classic datasets, written to teach a pattern. Their numbers are representative, not from a logged run.
+
 ## Patterns
 Reusable techniques (feature engineering, validation strategy, ensembling, etc.) are catalogued in [PATTERNS.md](./PATTERNS.md) and cross-linked from each case study.
 

@@ -29,6 +29,9 @@ A problem-type-agnostic checklist. Not a modeling cookbook — a thinking order.
 
 ## 6. Compare strategies, don't assume one by reputation
 - SMOTE is not automatically better than class weighting — it lost in [Credit Card Fraud Detection](./imbalanced-data/credit-card-fraud-detection/README.md) because the feature space wasn't meaningfully interpolatable. Test alternatives on the same model/split before committing.
+- Compare against a fixed, leak-free baseline on the same folds, not against the previous version. In [Pump it Up](./classification/pump-it-up-water-pumps/README.md), class weights added in v2 cost 3 points of accuracy and went unnoticed for six versions because each version only compared itself to the one before — see [[paired-same-fold-ablation]].
+- A single holdout on a small dataset can overstate a gain by as much as the gain itself. In [Disaster Tweets](./nlp/disaster-tweets/README.md) this happened three times, once per model family — see [[single-split-optimism]].
+- A result that suddenly looks too good is leakage until proven otherwise — see [[too-good-to-be-true-is-leakage]] in [PaySim Mobile-Money Fraud](./imbalanced-data/paysim-mobile-money-fraud/README.md).
 - Try more than one imbalance/resampling/regularization strategy when the choice is non-obvious, and report the comparison — the comparison itself is often the most useful part of the write-up.
 
 ## 7. Tune the decision, not just the model
